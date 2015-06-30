@@ -6,7 +6,7 @@ In case if you changed your access concept and you need to delete a lot of old g
 
 * leave the old groups inside of yaml config files;
 * redefine the group property "path" to the "/home/groups/oldgroups" for example;
-* delete the membership properties "isMemberOf:" and "members:" from configuration of old groups in the yaml config files;
+* delete the membership from properties "isMemberOf:" and "members:" or properties themselves from configuration of old groups in the yaml config files;
 * delete ACE configuration of old groups under the "- ace_config:" section;
 * install the new configurations to AEM;
 * trigger the 'execute' method of the AC service (all ACEs of old groups will be deleted);
