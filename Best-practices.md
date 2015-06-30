@@ -1,5 +1,3 @@
-Welcome to the accesscontroltool wiki!
-
 ### Best practices.
 
 **1.	How to delete old groups and their ACEs not used any more.**
