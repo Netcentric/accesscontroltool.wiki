@@ -10,4 +10,4 @@ In case if you changed your access concept and you need to delete a lot of old g
 * delete ACE configuration of old groups under the "- ace_config:" section;
 * install the new configurations to AEM;
 * trigger the 'execute' method of the AC service (all ACEs of old groups will be deleted);
-* after that you can delete the old groups under "/home/groups/oldgroups" over CRXDE for example.
+* after that you can delete the old groups definition inside of yaml config files and also in AEM under "/home/groups/oldgroups" over CRXDE.
