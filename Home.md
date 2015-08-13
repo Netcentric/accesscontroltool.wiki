@@ -1,4 +1,8 @@
-### Best practices.
+### Documentation
+
+https://github.com/Netcentric/accesscontroltool/blob/develop/README.md
+
+### Tips & Tricks
 
 **1.	How to delete old groups and their ACEs not used any more.**
 
