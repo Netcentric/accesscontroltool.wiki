@@ -6,6 +6,8 @@ https://github.com/Netcentric/accesscontroltool/blob/develop/README.md
 
 **1.	How to delete old groups and their ACEs not used any more.**
 
+NOTE: If there is a one-to-one mapping from old groups to new groups (e.g. if just location or naming scheme has changed, the new feature https://github.com/Netcentric/accesscontroltool/issues/44 can be used)
+
 In case if you changed your access concept and you need to delete a lot of old groups placed in different hierarchical folders as well as all old groups ACEs the next way will reduce your time by doing it automatically and quickly:
 
 * leave the old groups inside of yaml config files;
