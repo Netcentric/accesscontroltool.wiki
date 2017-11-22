@@ -1,7 +1,5 @@
 -- DRAFT --
 
-# General Overview
-
 | Aspect | Behaviour when added via config | Behaviour when not present in config | Current config options for behaviour | Proposed config option |
 | --- | --- | --- | --- | --- |
 | Users and Groups | are created | not removed | `obsolete_authorizables` can be used [docu](https://github.com/Netcentric/accesscontroltool/blob/develop/docs/AdvancedFeatures.md#automatically-purge-obsolete-groups-and-users) | leave as is | 
