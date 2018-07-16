@@ -1,11 +1,1 @@
--- DRAFT --
-
-| Aspect | Behaviour when added via config | Behaviour when not present in config | Current config options for behaviour | Proposed config option |
-| --- | --- | --- | --- | --- |
-| Users and Groups | are created | not removed | `obsolete_authorizables` can be used [docu](https://github.com/Netcentric/accesscontroltool/blob/develop/docs/AdvancedFeatures.md#automatically-purge-obsolete-groups-and-users) | leave as is | 
-| Relationships between users and groups within config not "leaving the config space" (`isMemberOf` or `members`, internally `members` is always translated to `isMemberOf` on the other side of the relationship) | are created | are removed | none | none |
-| Relationships of users and groups "leaving the config space" and hence inheriting permissions from elsewhere (`isMemberOf`) | are created | are removed | `keepExistingMembershipsForGroupNamesRegEx`: [docu](https://github.com/Netcentric/accesscontroltool/blob/develop/docs/AdvancedFeatures.md#configure-memberships-to-dynamic-groups) | Proposal: `unmanagedExternalIsMemberOfRegex` on authorizable config. Default in global config `defaultUnmanagedExternalIsMemberOfRegex` that is taken as default for config beans that do not specify it. If nothing is configured manage everything |
-| Relationships of groups leaving the "config space" and pushing permissions to other, existing authorizables (`members`) | are created | are removed (if not regular user, regular users are often assigned by user administrators) | unfortunately same as in row above | Proposal: `unmanagedExternalMembersRegex` on group config. Default in global config `defaultUnmanagedExternalMembersRegex` that is taken as default for config beans that do not specify it. If nothing is configured manage everything |
-| ACEs for authorizables in the config | are created | are removed | none | Currently discussed in [#212](https://github.com/Netcentric/accesscontroltool/issues/212) proposing a property `ignoreAcesInPaths` or `restrictAcesRegex` -  NEW Proposal: `unmanagedAcePathsRegex` on authorizable config. |
-
-IMPORTANT HINT: The values in column "Current config options for behaviour" only affect the cleanup. The idea of the proposed unmanagedXXX properties would be that they also prevent creating relationships/ACEs that are explicitly marked as unmanaged by AC Tool Config - that way the create/remove-cycle would be consistent.
+Table has moved to https://github.com/Netcentric/accesscontroltool/blob/develop/docs/AdvancedFeatures.md#configure-unmanaged-aspects
